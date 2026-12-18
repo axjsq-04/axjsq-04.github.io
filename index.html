@@ -3,28 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>安心加速器</title>
+  <title>安心加速器｜官方下载</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #17233f;
+      font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      background: #f4f8ff;
+    }
+    .hero {
+      padding: 56px 20px 64px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(120deg, #36b7ee, #2862ed);
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 22px;
+      background: white;
+      box-shadow: 0 8px 24px #123b8755;
+    }
+    h1 { margin: 20px 0 10px; font-size: 42px; }
+    .subtitle { margin: 0; font-size: 18px; opacity: .95; }
+    .content {
+      max-width: 760px;
+      margin: 36px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .card {
+      padding: 30px;
+      border: 1px solid #dce8fb;
+      border-radius: 18px;
+      background: white;
+      box-shadow: 0 12px 32px #214b8510;
+    }
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin: 24px 0;
+    }
+    .button {
+      display: inline-block;
+      min-width: 220px;
+      padding: 15px 22px;
+      border-radius: 10px;
+      color: white;
+      background: linear-gradient(100deg, #426cff, #a333f5);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button:hover { filter: brightness(1.08); }
+    .all-versions { color: #3565df; }
+    footer { margin: 28px 0; color: #78849a; font-size: 14px; }
+  </style>
 </head>
 <body>
-  <h1>安心加速器</h1>
-  <p>产品介绍与版本更新</p>
+  <header class="hero">
+    <img class="logo" src="logo.png" alt="安心加速器 Logo">
+    <h1>安心加速器</h1>
+    <p class="subtitle">世界很大，连接很简单</p>
+  </header>
 
-  <p>
-    <a href="https://github.com/axjsq-04/axjsq-04.github.io/releases/download/2026-12-18/anxin-2-1.0.12.apk">
-      下载 Android 版（2.1.0.12）
-    </a>
-  </p>
+  <main class="content">
+    <section class="card">
+      <h2>选择你的设备版本</h2>
+      <p>查看各平台版本与更新说明，下载适合你的客户端。</p>
 
-  <p>
-    <a href="https://github.com/axjsq-04/axjsq-04.github.io/releases/download/2026-12-18/anxin-2-1.3.43-x64.exe">
-      下载 Windows 64 位版（2.1.3.43）
-    </a>
-  </p>
+      <div class="buttons">
+        <a class="button"
+           href="https://github.com/axjsq-04/axjsq-04.github.io/releases/download/2026-12-18/anxin-2-1.0.12.apk">
+          下载 Android 版 · 2.1.0.12
+        </a>
+        <a class="button"
+           href="https://github.com/axjsq-04/axjsq-04.github.io/releases/download/2026-12-18/anxin-2-1.3.43-x64.exe">
+          下载 Windows 64 位版 · 2.1.3.43
+        </a>
+      </div>
 
-  <p>
-    <a href="https://github.com/axjsq-04/axjsq-04.github.io/releases/latest">
-      查看所有版本与更新说明
-    </a>
-  </p>
+      <a class="all-versions"
+         href="https://github.com/axjsq-04/axjsq-04.github.io/releases/latest">
+        查看所有版本与更新说明
+      </a>
+    </section>
+
+    <footer>© 安心加速器 · 官方下载与版本信息</footer>
+  </main>
 </body>
 </html>
